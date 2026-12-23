@@ -45,8 +45,9 @@ Teks
 NARASI
 
 
-"Menu hari ini rencananya… ayam!"
-"Kakek pasang jurus andalan: duduk santai, pura-pura nggak butuh."
-"Sedikit lagi… sedikit lagi… LHO, YAM? Mau ke mana?!"
-"Ayamnya kabur, dan kakek garuk kepala yang gak gatal..
-"Nggak apa-apa, Kek. Yang penting sudah berusaha. Malam ini kita makan… tempe!" 😂
+HOOK:Seorang pesepeda terpeleset kejurang,,dan seekor anjing hanya melihat begitu saja .
+Bro, bahkan anjingnya sampai menonton sambil berpikir, 'Serius, kamu mau melakukan itu?' 😂
+ISI:Dia sedang bersepeda melewati jalur tebing berbatu yang sempit. Satu kesalahan bisa membuat keseimbangannya terganggu. Aksi seperti ini membutuhkan fokus, kendali, dan kepercayaan diri luar biasa.
+Dan anjing itu? Mungkin sedang berpikir, 'Aku jalan kaki saja deh, terima kasih!' 😂
+CTA:Kalau kamu menikmati aksi gila ini, jangan lupa like dan subscribe!"
+di hook pakai meme atau template yang sudah di sediakan foto anjing dan wanita dengan garis kuning .
