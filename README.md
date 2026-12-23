@@ -3,8 +3,7 @@
 Perintah Edit Video
 
 Baca semua file di repo ini, lalu buat satu video vertikal mengikuti gaya
-video referensi. Tiru gayanya saja, jangan pakai watermark atau nama channel
-dari referensi.
+video referensi. Tiru gayanya saja,  pakai watermark BANGBARA97 
 
 Bahan (sesuaikan nama folder/file)
 
