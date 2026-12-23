@@ -1,17 +1,52 @@
 # KONTEN-PRO-README.MD
-buatkan saya video short ala video referensi yang sudah saya kirimkan di folder.eksekusi sesuai dengan apa yang sudah saya kirimkan.. untuk beberapa bahan ambil secukupnya sesuai kebutuhan,jangan pakai sound efek berulang di satu video , gunakan sound transisi di setiap perpindahan video..semua bahan sudah saya kirim dari mulai backsound,gaya font, audio narasi,efek meme/sound transisi, video referensi,dan video bahan yang mau di eksekusi nya,,ambil beberapa efek di folder footage.dan pakai watermark CINDAY OFFICIAL..
-narasi : This dog almost became lunch!
 
-So, a CCTV clip posted by the Instagram account Todo Un País shows a jaguar suddenly pouncing on a black dog in a home's yard.
+Perintah Edit Video
 
-The jaguar clings on like an unpaid bill, and it just won't let go. The poor dog is lying there thinking, "Bro, what did I even do?"
+Baca semua file di repo ini, lalu buat satu video vertikal mengikuti gaya
+video referensi. Tiru gayanya saja, jangan pakai watermark atau nama channel
+dari referensi.
 
-Ten seconds, twenty seconds, and they're still in the same position. Is this a fight or a cuddle session?
+Bahan (sesuaikan nama folder/file)
 
-But suddenly, whoosh! The dog breaks free. And the jaguar runs off like it just remembered it left the stove on.
+• referensi/ : video contoh gaya edit
+• bahan/video/ : video utama
+• bahan/gambar/ : foto, meme, screenshot komentar
+• audio/ : voice over
+•dll.
 
-That's when the gate opens. A woman in a purple dress walks out barefoot to get the dog. Now that's real courage!
+Format
 
-The dog comes right to her, and they head back inside. What a relief!
+• MP4, 9:16, 1080x1920, 30 fps
+• Durasi mengikuti voice over
 
-Let's watch that escape one more time. So slippery! What do you think? Is the dog that skilled, or was the jaguar just messing around? Drop your comment below!
+Pembuka (3 detik pertama)
+
+• Gaya thumbnail: orang utama dipotong dari latar, besar di tengah.
+Wajah tidak boleh diubah.
+• Latar grid kertas,
+• Judul besar 3 baris di area dada: baris 1 hitam di kotak kuning,
+baris 2 sangat besar merah dan putih, baris 3 putih  hitam.
+• Zoom in pelan,
+
+Isi video
+
+• Ganti visual tiap 2-4 detik sesuai kalimat narasi.
+• Selingi video utama dengan meme reaksi dan screenshot komentar.
+• Screenshot komentar ditampilkan sebagai kartu putih yang muncul satu per
+satu, kata penting dilingkari merah.
+• Video yang tidak penuh diberi latar hitam bermotif kotak-kotak.
+
+Teks
+
+• Subtitle putih tebal di kotak hitam, tengah bawah.
+• Maksimal 4 kata per tampilan, pas dengan suara.
+• Watermark di tengah atas: @BANGBARA97
+
+NARASI
+
+
+"Menu hari ini rencananya… ayam!"
+"Kakek pasang jurus andalan: duduk santai, pura-pura nggak butuh."
+"Sedikit lagi… sedikit lagi… LHO, YAM? Mau ke mana?!"
+"Ayamnya kabur, dan kakek garuk kepala yang gak gatal..
+"Nggak apa-apa, Kek. Yang penting sudah berusaha. Malam ini kita makan… tempe!" 😂
