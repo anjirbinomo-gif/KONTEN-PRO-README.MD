@@ -29,10 +29,10 @@ Buat hook persis gaya referensi.mp4:
   dari kanan
 - Foto/video cuplikan miring di kiri atas, masuk dari kiri
 - Judul bertumpuk tebal masuk dari kiri:
-   [liburan malah] kuning outline hitam
-   "[ribut]" hitam di kotak putih
+   [satu pelukan] kuning outline hitam
+   "[dua nyawa]" hitam di kotak putih
   
-  "[sama monyet]" merah besar outline hitam
+  "[terselamatkan]" merah besar outline hitam
 
 - Gerakan cepat, halus, dengan motion blur
 - Tutup dengan transisi light leak oranye-putih
@@ -42,7 +42,7 @@ Buat hook persis gaya referensi.mp4:
 Isi video
 
 • Ganti visual tiap 2-4 detik sesuai kalimat narasi.
-• Selingi video utama dengan meme reaksi dan screenshot monyet.
+• Selingi video utama dengan stiker
 • Screenshot komentar ditampilkan sebagai kartu putih yang muncul satu per
 satu, kata penting dilingkari merah.
 • Video yang tidak penuh diberi latar hitam bermotif kotak-kotak.
@@ -54,15 +54,28 @@ Teks
 • Watermark di tengah atas: @BANGBARA97
 
 SFX :
-Awal: suara record scratch.
-Saat kacamata diambil: suara pop.
-Saat monyet ngamuk: suara dramatis.
-Ending: suara komedi bruh.
+Awal: 
+
+Ending: 
 
 narasi :
-hook :Liburan ke Bali niatnya cari ketenangan, eh malah ketemu preman lokal! 🤣
-isi : Awalnya si monyet cuma iseng ngambil kacamata wisatawan. Tapi begitu kacamatanya berhasil direbut kembali, dia langsung ngamuk!
-Waduh, ternyata bukan cuma manusia yang nggak rela kehilangan barang kesayangan. Monyet juga punya harga diri, Bos!
-Lain kali kalau ketemu monyet, jangan lupa… jaga barang, bukan malah ngajak debat! 😂"
+Sembilan puluh menit! Seorang ayah, dan bayi berusia enam bulan.
 
+Makassar, Sabtu sore, dua puluh enam Desember. Warga Sinassara, Tallo, menelepon satu satu nol. Darurat!
+
+Seorang ayah, tiga puluh satu tahun, sedang mengalami krisis emosional. Dan bayinya... ada bersamanya.
+
+Kapolsek Tallo, A-Ka-Pe Asfada, dan personelnya langsung ke lokasi.
+
+Tapi ini nggak bisa buru-buru. Ajak bicara. Bujuk pelan-pelan. Tetap sabar. Selama sembilan puluh menit!
+
+Sampai akhirnya, terdengar satu kalimat...
+
+"Ayo Pak... kita turun."
+
+Dan berhasil! Ayah dan bayinya selamat.
+
+Kadang, jadi penyelamat bukan cuma soal berani. Tapi juga sabar, peduli, dan mau memahami.
+
+Salut, Pak Polisi!
 
