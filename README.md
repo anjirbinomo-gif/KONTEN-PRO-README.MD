@@ -2,7 +2,7 @@
 `Video referensi/REFERENSI_GAYA.mp4` adalah patokan utama. Sebelum edit, buka dan cek frame-nya (terutama detik 0-3 tiap 0,1 detik), lalu tiru persis: susunan, animasi, ukuran, posisi, warna, font, ritme meme dan penutup.
 Yang diganti cuma isinya (video, voice, teks, gambar, meme) sesuai konten baru.
 Kalau tulisan di bawah beda sama video acuan, ikuti video acuan. Video referensi lain diabaikan.
-
+pakai efek lucu stiker, green screen pas momen lucu bila perlu..kalo gak perlu gak usah 
 ## Bahan per konten
 Video utama, voice, teks narasi, logo, karakter, gambar hook (PNG transparan), folder `Meme`, folder `Sfx`, dan screenshot profil/komentar (kalau ada).
 
