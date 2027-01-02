@@ -49,3 +49,5 @@ Kecil (100 px, agak transparan) di atas tengah. Penutup: layar digelapkan, logo 
 - Pelan di bawah narasi, jarak sekitar 3 detik (kecuali whoosh hook).
 - Kalau sound yang dibutuhin nggak ada, tanya gue.
 
+WATERMARK 
+logo di tengah atas video dengan opacity 80%
